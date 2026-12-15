@@ -1,6 +1,6 @@
 # Predicting adult weight from survey data
 
-**Solo project by Ozgur Saracoglu**
+**by Ozgur Saracoglu**
 
 **How much does a BMI category give away when estimating weight?** This Python project compares a regression ensemble with and without BMI information on the same held-out rows. The [one-page usage guide](docs/usage.pdf) walks through the experiment.
 
